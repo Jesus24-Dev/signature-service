@@ -48,10 +48,10 @@ SIGNATURE_ALGORITHM=HS256
 Start the service:
 
 ```bash
-npm start
+npm run build && npm start 
 ```
 
-The service will run on the configured port (default `3000`).
+The service will run on the configured port (default `3001`).
 
 ## API
 
@@ -96,14 +96,6 @@ Response:
 }
 ```
 
-## Development
-
-Run tests and linting:
-
-```bash
-npm test
-npm run lint
-```
 
 ## Contributing
 
